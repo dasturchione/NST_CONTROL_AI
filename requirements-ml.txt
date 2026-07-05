@@ -1,0 +1,24 @@
+# Heavy ML dependencies for the real detection / OCR backends.
+# Installed separately from requirements.txt because these pull in large
+# wheels (torch, onnxruntime) with stricter version constraints.
+#
+#   pip install -r requirements-ml.txt
+#
+# Enable them via .env:
+#   DETECTOR_BACKEND=yolo
+#   OCR_BACKEND=rapid
+
+# --- Detection (DETECTOR_BACKEND=yolo) ---
+# Pulls in torch + torchvision (CPU build).
+ultralytics==8.4.87
+
+# --- OCR (OCR_BACKEND=rapid) ---
+# RapidOCR runs the PP-OCR models on onnxruntime; no paddlepaddle needed and
+# installs cleanly on Python 3.13/3.14 (unlike paddlepaddle).
+rapidocr-onnxruntime==1.2.3
+
+# NOTE: The PaddleOCR backend (OCR_BACKEND=paddle) additionally needs
+# paddleocr + paddlepaddle, which currently have NO wheels for Python 3.14.
+# Use it only on Python 3.11/3.12:
+#   paddleocr==2.9.1
+#   paddlepaddle==2.6.2

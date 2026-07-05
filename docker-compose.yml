@@ -1,0 +1,25 @@
+services:
+  ocrai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ocrai:latest
+    container_name: ocrai
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.docker
+    volumes:
+      # Model weights mounted from host so updating the model does not require
+      # rebuilding the image. Put meter_yolo.pt in ./models/weights/.
+      - ./models:/app/models
+      # Persist uploads and logs across container restarts.
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/v1/vision/health').status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 40s
+      retries: 3

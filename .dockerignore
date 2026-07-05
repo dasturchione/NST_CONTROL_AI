@@ -1,0 +1,32 @@
+# Virtualenv / caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dev-only: dataset and annotation staging are not needed in the runtime image
+datasets/
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Model weights are mounted as a volume, not baked in
+models/*
+!models/.gitkeep
+!models/weights/.gitkeep
+
+# Secrets / local env (provided at runtime via env_file)
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# VCS / IDE / docs / scratch
+.git/
+.gitignore
+.idea/
+.vscode/
+.claude/
+*.md
+scripts/

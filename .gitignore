@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+uploads/*
+!uploads/.gitkeep
+
+models/*
+!models/.gitkeep
+
+.idea/
+.vscode/
+
+.env_staging/

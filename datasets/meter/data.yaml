@@ -1,0 +1,11 @@
+# YOLO dataset config for water-meter display detection.
+# Paths are relative to this file's directory (Ultralytics resolves them
+# against the `path` root below).
+
+path: .            # dataset root (this folder)
+train: images/train
+val: images/val
+
+# Single class: the numeric reading / display region to crop for OCR.
+names:
+  0: display

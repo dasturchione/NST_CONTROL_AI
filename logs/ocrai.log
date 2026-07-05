@@ -1,0 +1,26 @@
+2026-07-05 21:22:42.510 | INFO     | app.main:lifespan:37 - Shutting down OCRAI
+2026-07-05 23:41:24.806 | INFO     | app.core.logger:setup_logging:42 - Logging initialised (level=INFO)
+2026-07-05 23:41:24.806 | INFO     | app.main:lifespan:22 - Starting OCRAI v1.0.0
+2026-07-05 23:41:24.806 | INFO     | app.api.v1.dependencies:build_meter_reading_service:79 - Building pipeline (detector=yolo, ocr=rapid)
+2026-07-05 23:41:24.807 | ERROR    | app.main:lifespan:34 - Model unavailable at startup: YOLO weights not found: models\weights\meter_yolo.pt
+2026-07-05 23:42:22.424 | INFO     | app.main:lifespan:37 - Shutting down OCRAI
+2026-07-05 23:42:29.027 | INFO     | app.core.logger:setup_logging:42 - Logging initialised (level=INFO)
+2026-07-05 23:42:29.027 | INFO     | app.main:lifespan:22 - Starting OCRAI v1.0.0
+2026-07-05 23:42:29.028 | INFO     | app.api.v1.dependencies:build_meter_reading_service:79 - Building pipeline (detector=yolo, ocr=rapid)
+2026-07-05 23:42:29.029 | ERROR    | app.main:lifespan:34 - Model unavailable at startup: YOLO weights not found: models\weights\meter_yolo.pt
+2026-07-06 00:24:02.695 | INFO     | app.main:lifespan:37 - Shutting down OCRAI
+2026-07-06 00:24:08.528 | INFO     | app.core.logger:setup_logging:42 - Logging initialised (level=INFO)
+2026-07-06 00:24:08.528 | INFO     | app.main:lifespan:22 - Starting OCRAI v1.0.0
+2026-07-06 00:24:08.529 | INFO     | app.api.v1.dependencies:build_meter_reading_service:79 - Building pipeline (detector=yolo, ocr=rapid)
+2026-07-06 00:24:08.530 | ERROR    | app.main:lifespan:34 - Model unavailable at startup: YOLO weights not found: models\weights\meter_yolo.pt
+2026-07-06 00:25:15.058 | INFO     | app.main:lifespan:37 - Shutting down OCRAI
+2026-07-06 00:25:17.781 | INFO     | app.core.logger:setup_logging:42 - Logging initialised (level=INFO)
+2026-07-06 00:25:17.782 | INFO     | app.main:lifespan:22 - Starting OCRAI v1.0.0
+2026-07-06 00:25:17.782 | INFO     | app.api.v1.dependencies:build_meter_reading_service:79 - Building pipeline (detector=yolo, ocr=rapid)
+2026-07-06 00:25:17.783 | ERROR    | app.main:lifespan:34 - Model unavailable at startup: YOLO weights not found: models\weights\meter_yolo.pt
+2026-07-06 00:25:33.152 | INFO     | app.services.dataset_service:stage_upload:75 - Staged annotation image 187d4944541d42d1854c99c40a250e9e.jpg (450x300)
+2026-07-06 00:26:03.812 | INFO     | app.services.dataset_service:save_sample:109 - Saved sample image_001 (1 boxes) to train
+2026-07-06 00:26:13.582 | INFO     | app.services.dataset_service:delete_sample:183 - Deleted sample sample_001 from train
+2026-07-06 00:26:32.045 | INFO     | app.services.training_service:start:90 - Training started (pid=20128)
+2026-07-06 00:26:38.351 | INFO     | app.services.training_service:_pump:131 - Training finished (code=1)
+2026-07-06 00:26:58.609 | INFO     | app.main:lifespan:37 - Shutting down OCRAI
