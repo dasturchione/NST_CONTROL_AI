@@ -1,14 +1,35 @@
+# --- Python ---
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 
+# --- Runtime data (kept as empty dirs via .gitkeep) ---
 uploads/*
 !uploads/.gitkeep
+logs/*
+!logs/.gitkeep
 
-models/*
+# --- Model weights (large binaries; provided on the server, not via git) ---
+models/**/*.pt
+models/**/*.onnx
 !models/.gitkeep
+!models/weights/.gitkeep
 
+# --- Annotation staging (dev dashboard temp) ---
+datasets/meter/_staging/
+
+# --- Secrets / local env ---
+# Real env lives on each machine. Committed templates: .env.example,
+# .env.production.example, .env.docker (no secrets).
+.env
+.env.local
+*.local
+
+# --- IDE / OS ---
 .idea/
 .vscode/
-
-.env_staging/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+# Force LF line endings so shell scripts / Dockerfile work on the Linux server
+# regardless of the developer's OS (Windows checkouts won't inject CRLF).
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+Dockerfile text eol=lf
+
+# Binary assets — never touch line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pt  binary
+*.onnx binary
